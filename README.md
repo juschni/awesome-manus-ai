@@ -10,6 +10,7 @@ Manus AI is the world's first general-purpose AI agent that can complete complex
 - [Skills & Extensions](#skills--extensions)
 - [Cost Optimization](#cost-optimization)
 - [Tutorials & Guides](#tutorials--guides)
+- [Tips & Tricks](#tips--tricks)
 - [Community](#community)
 - [Articles & Blog Posts](#articles--blog-posts)
 - [Videos](#videos)
@@ -21,6 +22,7 @@ Manus AI is the world's first general-purpose AI agent that can complete complex
 - [Manus AI](https://manus.im) - Official website
 - [Manus Documentation](https://docs.manus.im) - Official documentation
 - [Manus Blog](https://blog.manus.im) - Official blog with updates and tutorials
+- [Manus Help Center](https://help.manus.im) - Support, billing, and feedback portal
 
 ## Skills & Extensions
 
@@ -39,6 +41,15 @@ Manus AI is the world's first general-purpose AI agent that can complete complex
 - [Manus AI Tutorial - Complete Guide](https://credit-optimizer-landing.manus.space/tutorial) - 9-chapter beginner's guide covering all features
 - [How to Save Money on Manus AI](https://credit-optimizer-landing.manus.space/save-credits) - 15+ practical tips for reducing credit consumption
 - [Manus AI Glossary](https://credit-optimizer-landing.manus.space/glossary) - 30+ terms explained with searchable interface
+
+## Tips & Tricks
+
+- **Break complex tasks into phases** — Manus performs best when goals are clearly defined with sequential steps rather than vague open-ended prompts.
+- **Use Project Instructions** — Persist context across sessions by setting project-level instructions via the connector config, so Manus always knows your preferences and constraints.
+- **Leverage built-in Skills** — Manus ships with specialized skills (e.g., for image generation, video production, TTS, and slides) that unlock advanced workflows without extra setup.
+- **Schedule recurring tasks** — Use the built-in scheduling feature to automate regular reports, data pulls, or content digests.
+- **Attach files for context** — Upload PDFs, spreadsheets, or images directly in your prompt to give Manus richer context for analysis or transformation tasks.
+- **Use Standard mode for research, Max mode for execution** — Standard mode is sufficient for information gathering; switch to Max mode for complex multi-step tasks requiring deeper reasoning.
 
 ## Community
 
@@ -72,4 +83,4 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
+[![CC0](https://mirrors.creativecommons.org/pressmark/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
